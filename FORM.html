@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="form.css">
+    <title>Document</title>
+</head>
+<div class="container"> <form>
+    <body>
+        <h1>Formulario de ingreso</h1>
+        <label for="propietario" >Propietario:</label>
+        <br>
+        <input type="text" name="propietario" placeholder="Nombre del propietario" required>
+        <br><br>
+
+        <label for="placa" >Placa:</label>
+        <br>
+        <input type="text" name="placa" placeholder="Placa" required>
+        <br><br>
+
+        <label for="marca">Marca:</label>
+        <select name="marca" id="">
+            <option value="chevrolet">Chevrolet</option>
+            <option value="ford">Ford</option>
+            <option value="nissan">Nissan</option>
+            <option value="toyota">Toyota</option>
+            <option value="honda">Honda</option>
+        </select>
+        </input>
+        <br><br> 
+        <label for="modelo" >Modelo:</label>
+        <br>
+        <input type="text" name="modelo" placeholder="Modelo del vehículo" required>
+
+        <br><br>
+        <label for="servicio">Tipo de servicio:</label><br>
+        <input type="radio" name="servicio"><label class="servicio"> Aceite</label><br>
+        <input type="radio" name="servicio"><label class="servicio"> Alineo</label><br>
+        <input type="radio" name="servicio"><label class="servicio"> Balanceo</label><br>
+        <input type="radio" name="servicio"><label class="servicio"> Lavado</label><br>
+        <br>
+
+        <label for="tipodelavado">Tipo de lavado:</label><br>
+        <input type="radio" name="lavado" ><label class="lavado">Publico</label><br>
+        <input type="radio" name="lavado" ><label class="lavado">Privado</label>
+
+    </body>
+</form>
+</div>
+</html>
